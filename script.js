@@ -56,7 +56,7 @@ verifyButton.addEventListener("click", () => {
 resetButton.addEventListener("click", () => {
     selectedTiles.clear();
     para.textContent = "";
-    isVerified = false;
+    isVerified =false;
     resetButton.hidden = true;
     verifyButton.hidden = true;
 
